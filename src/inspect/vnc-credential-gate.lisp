@@ -28,13 +28,13 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :glass/vncauth :glass/client :mcclim :mcclim-render :sb-concurrency))
+    (mapc #'require '(:glass :glass/vncauth :glass/client :mcclim :mcclim-render :sb-concurrency))
     (asdf:load-asd "/home/claude/glass/backend/mcclim-glass.asd")
     (asdf:load-system :mcclim-glass)
     ;; The gateway's video path, exactly as the gateway loads it.  Optional only in the
     ;; sense that this file says so if it is missing; the evidence needs it.
     (ignore-errors
-     (ql:quickload '(:webrtc-data :webrtc-media))
+     (mapc #'require '(:webrtc-data :webrtc-media))
      ;; ASKED FOR BY NAME.  This used to load an absolute path under /home/claude —
      ;; another machine's home directory — so on every other machine the form failed
      ;; inside its own IGNORE-ERRORS and the gate carried on without the video path
@@ -412,7 +412,7 @@
 (load \"~~/quicklisp/setup.lisp\")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :mcclim :mcclim-render :sb-concurrency))   ; NO :glass/vncauth
+    (mapc #'require '(:glass :mcclim :mcclim-render :sb-concurrency))   ; NO :glass/vncauth
     (asdf:load-asd \"/home/claude/glass/backend/mcclim-glass.asd\")
     (asdf:load-system :mcclim-glass)))
 (in-package :clim-glass)

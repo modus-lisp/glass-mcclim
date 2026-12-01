@@ -41,7 +41,7 @@
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
     (asdf:load-asd (merge-pathnames "../glass.asd" *load-truename*))
-    (ql:quickload '(:glass/client :glass/text))))
+    (mapc #'require '(:glass/client :glass/text))))
 
 (defpackage #:glass-nested-copyrect (:use #:cl) (:local-nicknames (#:gc #:glass-client)))
 (in-package #:glass-nested-copyrect)

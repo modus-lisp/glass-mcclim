@@ -7,7 +7,7 @@
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
-  (let ((*standard-output* (make-broadcast-stream))) (ql:quickload '(:glass :cram :chipz))))
+  (let ((*standard-output* (make-broadcast-stream))) (mapc #'require '(:glass :cram :chipz))))
 (in-package :glass)
 
 (defclass sink (sb-gray:fundamental-binary-output-stream) ((n :initform 0 :accessor sink-n)))

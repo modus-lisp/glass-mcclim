@@ -2232,7 +2232,7 @@ for the same reason and in the same way COMPOSITE-SEAT binds it."
         (sel      (%loom-fn '#:loom.glass "SELECTION-TEXT"))
         (stop     (%loom-fn '#:loom.glass "STOP")))
     (unless (and attach-b onk onp pump)
-      (error "loom/glass not loaded — (ql:quickload :loom/glass)"))
+      (error "loom/glass not loaded — (require :loom/glass)"))
     (let* ((fb (glass:make-framebuffer width height (glass:rgb 255 255 255)))
            (c (glass-port-cascade port))
            (app (funcall attach-b url fb)))
@@ -2317,7 +2317,7 @@ for the same reason and in the same way COMPOSITE-SEAT binds it."
                  (flet ((c (k) (let ((v (if (= ch 1) (aref img y x) (aref img y x k)))) (if p16 (ash v -8) v))))
                    (if (= ch 1) (let ((v (c 0))) (values v v v 255))
                        (values (c 0) (c 1) (c 2) (if (>= ch 4) (c 3) 255))))))))
-    (t (error "no image decoder — (ql:quickload :pigment) or :opticl"))))
+    (t (error "no image decoder — (require :pigment) or :opticl"))))
 
 (defun wm-add-image (port path &key (max-w 960) (max-h 660))
   "Open the image file at PATH as a WM surface window — decoded (pigment, else opticl)
@@ -2359,7 +2359,7 @@ for the same reason and in the same way COMPOSITE-SEAT binds it."
    FORM — a decorated window with clickable slot drill-down.  Clouseau is an
    OPTIONAL runtime dependency, resolved by name so the backend needn't load it."
   (let ((fn (and (find-package '#:clouseau) (find-symbol "INSPECT" '#:clouseau))))
-    (unless (and fn (fboundp fn)) (error "clouseau is not loaded — (ql:quickload :clouseau)"))
+    (unless (and fn (fboundp fn)) (error "clouseau is not loaded — (require :clouseau)"))
     (let ((object (eval form))
           (fm (find-frame-manager :port port)))
       (sb-thread:make-thread
@@ -2377,7 +2377,7 @@ for the same reason and in the same way COMPOSITE-SEAT binds it."
    dependency, resolved by name.  NB: we must NOT wrap FORM in an error handler
    (that would preempt the debugger); instead we provide a clean ABORT restart."
   (let ((dbg (and (find-package '#:clim-debugger) (find-symbol "DEBUGGER" '#:clim-debugger))))
-    (unless (and dbg (fboundp dbg)) (error "clim-debugger not loaded — (ql:quickload :clim-debugger)"))
+    (unless (and dbg (fboundp dbg)) (error "clim-debugger not loaded — (require :clim-debugger)"))
     (let ((fm (find-frame-manager :port port)))
       (sb-thread:make-thread
        (lambda ()
@@ -2406,7 +2406,7 @@ for the same reason and in the same way COMPOSITE-SEAT binds it."
   "Open Climacs — the McCLIM Emacs-family editor (Zmacs' lineage) — optionally on
    FILE.  Climacs is an OPTIONAL runtime dependency, resolved by name."
   (let ((fn (and (find-package '#:climacs) (find-symbol "CLIMACS" '#:climacs))))
-    (unless (and fn (fboundp fn)) (error "climacs not loaded — (ql:quickload :climacs)"))
+    (unless (and fn (fboundp fn)) (error "climacs not loaded — (require :climacs)"))
     (wm-run-app port "climacs"
                 (lambda () (if file (funcall fn :new-process nil :buffers (list file))
                                (funcall fn :new-process nil))))))

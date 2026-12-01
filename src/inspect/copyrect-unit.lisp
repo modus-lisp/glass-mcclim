@@ -6,7 +6,7 @@
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
-  (let ((*standard-output* (make-broadcast-stream))) (ql:quickload :glass)))
+  (let ((*standard-output* (make-broadcast-stream))) (require :glass)))
 (in-package :glass)
 
 (defun run-case (w h ww wh ax ay bx by)

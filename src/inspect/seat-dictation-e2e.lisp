@@ -24,7 +24,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :mcclim :mcclim-render :sb-concurrency))
+    (mapc #'require '(:glass :mcclim :mcclim-render :sb-concurrency))
     (asdf:load-system :glass/headset)
     (asdf:load-system :glass/hearing)
     (asdf:load-system :glass/dictation)

@@ -6,7 +6,7 @@
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
-  (let ((*standard-output* (make-broadcast-stream))) (ql:quickload '(:glass :cram))))
+  (let ((*standard-output* (make-broadcast-stream))) (mapc #'require '(:glass :cram))))
 (in-package :glass)
 
 ;; a binary sink that just counts bytes (stands in for the socket)

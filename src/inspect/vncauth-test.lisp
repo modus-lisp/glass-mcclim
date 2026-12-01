@@ -6,7 +6,7 @@
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
-  (let ((*standard-output* (make-broadcast-stream))) (ql:quickload '(:glass :glass/vncauth))))
+  (let ((*standard-output* (make-broadcast-stream))) (mapc #'require '(:glass :glass/vncauth))))
 (in-package :glass)
 
 (let ((fail 0))

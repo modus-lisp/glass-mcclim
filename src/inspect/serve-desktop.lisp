@@ -19,7 +19,7 @@
   (when (and ql (not (find-package '#:quicklisp))) (load ql)))
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :glass/vncauth :mcclim :mcclim-render :sb-concurrency
+    (mapc #'require '(:glass :glass/vncauth :mcclim :mcclim-render :sb-concurrency
                     :pigment :clim-examples :clim-listener))   ; vncauth = DES via seal
     (ignore-errors (asdf:load-system :loom/glass))            ; the browser (optional)
     (ignore-errors (asdf:load-system :warren))                ; the file browser (optional)

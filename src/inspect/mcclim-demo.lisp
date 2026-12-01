@@ -13,7 +13,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :mcclim :mcclim-raster-image :zpng :chipz))))
+    (mapc #'require '(:glass :mcclim :mcclim-raster-image :zpng :chipz))))
 
 (defpackage #:glass-mcclim-demo (:use #:cl))
 (in-package #:glass-mcclim-demo)

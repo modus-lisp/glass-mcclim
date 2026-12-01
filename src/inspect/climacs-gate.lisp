@@ -81,7 +81,7 @@
 (defparameter *climacs-loaded*
   (handler-bind ((warning #'muffle-warning))
     (let ((*standard-output* (make-broadcast-stream)))
-      (ql:quickload '(:glass :mcclim :mcclim-render :sb-concurrency))
+      (mapc #'require '(:glass :mcclim :mcclim-render :sb-concurrency))
       (asdf:load-asd (merge-pathnames "../mcclim-glass.asd" *load-truename*))
       (asdf:load-system :mcclim-glass)
       ;; MCCLIM-GLASS/CLIMACS, not bare :CLIMACS — that system is climacs plus the

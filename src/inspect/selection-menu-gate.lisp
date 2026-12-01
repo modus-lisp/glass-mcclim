@@ -30,7 +30,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass)) (require :sb-concurrency)
+    (require :glass) (require :sb-concurrency)
     (ignore-errors (asdf:load-system :glass/speech))
     (asdf:load-asd (merge-pathnames "../mcclim-glass.asd" *load-truename*))
     (asdf:load-system :mcclim-glass)))

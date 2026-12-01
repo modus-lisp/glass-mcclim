@@ -8,7 +8,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :glass/term :pigment :sb-concurrency))
+    (mapc #'require '(:glass :glass/term :pigment :sb-concurrency))
     (asdf:load-asd (merge-pathnames "../mcclim-glass.asd" *load-truename*))
     (asdf:load-system :mcclim-glass)))
 (in-package :clim-glass)

@@ -38,8 +38,8 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :mcclim :mcclim-render :sb-concurrency))
-    (ignore-errors (ql:quickload :zpng))
+    (mapc #'require '(:glass :mcclim :mcclim-render :sb-concurrency))
+    (ignore-errors (require :zpng))
     ;; …relative to THIS FILE, not to the container it was written in: a gate that names
     ;; /home/claude only runs where it was born, and that is how a client-side regression
     ;; once stayed invisible to the very gate that tests for it.

@@ -7,7 +7,7 @@
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
-  (let ((*standard-output* (make-broadcast-stream))) (ql:quickload '(:glass))))
+  (let ((*standard-output* (make-broadcast-stream))) (require :glass)))
 (in-package :glass)
 
 ;;; the oracle's tile decoder, inlined (subenc 0 raw / 1 solid / 2-16 palette).

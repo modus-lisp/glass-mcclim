@@ -5,7 +5,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:mcclim :mcclim-render :glass :zpng :clim-examples))
+    (mapc #'require '(:mcclim :mcclim-render :glass :zpng :clim-examples))
     (require :sb-concurrency)
     (asdf:load-asd (merge-pathnames "../mcclim-glass.asd" *load-truename*))
     (asdf:load-system :mcclim-glass)))

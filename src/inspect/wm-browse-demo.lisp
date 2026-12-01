@@ -8,7 +8,7 @@
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))
   (let ((*standard-output* (make-broadcast-stream)))
-    (ql:quickload '(:glass :zpng :chipz))
+    (mapc #'require '(:glass :zpng :chipz))
     (asdf:load-system :loom/glass)                     ; the optional browser backend
     (require :sb-concurrency)
     (asdf:load-asd (merge-pathnames "../mcclim-glass.asd" *load-truename*))

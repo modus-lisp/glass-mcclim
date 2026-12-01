@@ -15,7 +15,7 @@ McCLIM is the last thing keeping three separate properties out of reach at once:
 
 - **C.** McCLIM's umbrella and `clim-examples`/`clim-listener` are the only source
   of CFFI in the kiln image. Everything else in the workspace is already clean.
-- **Quicklisp.** `serve-desktop.lisp` calls `ql:quickload` for exactly four
+- **Quicklisp.** `serve-desktop.lisp` needs Quicklisp's installed dist for exactly four
   systems — `mcclim`, `mcclim-render`, `clim-examples`, `clim-listener`. The rest
   are sibling repos that plain ASDF finds. Remove those four and the file needs no
   Quicklisp at all.
