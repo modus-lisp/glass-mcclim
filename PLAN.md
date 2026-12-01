@@ -4,7 +4,10 @@
 gets a window manager that runs without it; this repo becomes the shim that
 teaches McCLIM to be one client of that window manager among others.
 
-Nothing has been moved yet. This is the measurement and the plan.
+**Superseded (2026-12-01).** glass did not split this way: it rewrote the window manager
+without McCLIM (`glass/wm`) and removed the McCLIM desktop in glass commit `0bfc8e8`. That
+code now lives in `src/` here, unchanged and with its history; see the README. What follows
+is the August measurement and plan, kept as history.
 
 ## Why it is worth doing
 
