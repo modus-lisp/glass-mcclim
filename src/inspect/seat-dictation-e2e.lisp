@@ -17,8 +17,8 @@
 ;;;; it is the one that proves the gate is checking the right thing.  Needs stave and chord:
 ;;;; GLASS_EARS / GLASS_VOICE, or the paths below.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 8192 \
-;;;;        --non-interactive --load backend/inspect/seat-dictation-e2e.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 8192 \
+;;;;        --non-interactive --load src/inspect/seat-dictation-e2e.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

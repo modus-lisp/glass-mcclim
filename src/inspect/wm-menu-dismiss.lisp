@@ -2,7 +2,7 @@
 ;;;; the empty workspace) dismisses it, in WM mode.  Without a pointer grab a
 ;;;; workspace click never reached the menu's tracking loop, so it stayed open.
 ;;;; IN-PROCESS (reads the fb directly, injects pointer events through the backend).
-;;;;   sbcl --dynamic-space-size 4096 --disable-debugger --load backend/inspect/wm-menu-dismiss.lisp
+;;;;   $LISP --dynamic-space-size 4096 --disable-debugger --load src/inspect/wm-menu-dismiss.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -1,6 +1,6 @@
 ;;;; wm-menu-demo.lisp — the OPEN LOOK workspace root menu: right-click the bare
 ;;;; teal desktop to pop up the "Workspace" menu, hover an item, launch a terminal.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-menu-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-menu-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

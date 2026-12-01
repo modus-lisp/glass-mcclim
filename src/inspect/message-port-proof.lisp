@@ -5,7 +5,7 @@
 ;;;; red rectangle it drew appears in the compositor's fb), and (2) a neutral
 ;;;; :resize input tuple sent the other way drove the app to relayout (a later
 ;;;; :damage arrives at the new size).  In-process, so host load can't skew it.
-;;;;   sbcl --non-interactive --load backend/inspect/message-port-proof.lisp
+;;;;   $LISP --non-interactive --load src/inspect/message-port-proof.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

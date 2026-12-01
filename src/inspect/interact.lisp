@@ -1,5 +1,5 @@
 ;;;; interact.lisp — click a running stock app and screenshot before/after.
-;;;;   sbcl ... --load backend/inspect/interact.lisp -- <frame> <w> <h> <clickx> <clicky>
+;;;;   $LISP ... --load src/inspect/interact.lisp -- <frame> <w> <h> <clickx> <clicky>
 ;;;; Probes real gadget interaction and the multi-window (menu/popup) case.
 
 (require :asdf)

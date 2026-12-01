@@ -21,8 +21,8 @@
 ;;;;
 ;;;; In-process; the RFB listeners are real (that is what fills a seat's injector) but nothing
 ;;;; ever connects to them.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/seat-audio-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/seat-audio-gate.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

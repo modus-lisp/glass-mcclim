@@ -1,7 +1,7 @@
 ;;;; seat-transport-gate.lisp — a seat has a name of its own, and decides what carries it.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/seat-transport-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/seat-transport-gate.lisp
 ;;;;
 ;;;; docs/seats-and-transports.md makes two claims that this file is here to hold to:
 ;;;;
@@ -141,7 +141,7 @@
 
 (defparameter *child*
   (string-trim '(#\Space #\Newline)
-               (sh (format nil "sbcl --non-interactive --disable-debugger --load ~a 2>/dev/null | grep '^CHILD ' || true"
+               (sh (format nil "${LISP:-sbcl} --non-interactive --disable-debugger --load ~a 2>/dev/null | grep '^CHILD ' || true"
                            *child-src*))))
 (format t "    ~a~%" *child*)
 (check (search "nostr-keys=NIL" *child*)

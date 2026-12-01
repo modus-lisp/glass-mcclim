@@ -1,7 +1,7 @@
 ;;;; climacs-gate.lisp — Climacs opens on the glass desktop.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
-;;;;        --load backend/inspect/climacs-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
+;;;;        --load src/inspect/climacs-gate.lisp
 ;;;;
 ;;;; The root menu has offered "Editor (Climacs)" all along and it has never once
 ;;;; opened.  Five reasons, stacked one behind the other, each invisible until the

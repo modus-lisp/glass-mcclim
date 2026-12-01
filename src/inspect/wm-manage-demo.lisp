@@ -1,7 +1,7 @@
 ;;;; wm-manage-demo.lisp — window management: type into a terminal (echo works),
 ;;;; drag the bottom-right corner to RESIZE it, click the title-bar button to CLOSE
 ;;;; it.  Runs in-process, introspecting the live surface for exact coordinates.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-manage-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-manage-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

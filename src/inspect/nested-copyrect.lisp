@@ -31,10 +31,10 @@
 ;;;;   --gesture drag-d   the same, 160 px right AND down and back
 ;;;;
 ;;;; Needs the two fixtures up:
-;;;;   backend/inspect/scroll-desktop.lisp  -- 5931 4031 [W H]  (inner: a tall page)
-;;;;   backend/inspect/remote-desktop.lisp  -- 5921 5931 4021   (outer: hosts it)
+;;;;   src/inspect/scroll-desktop.lisp  -- 5931 4031 [W H]  (inner: a tall page)
+;;;;   src/inspect/remote-desktop.lisp  -- 5921 5931 4021   (outer: hosts it)
 ;;;; then:
-;;;;   sbcl --non-interactive --load inspect/nested-copyrect.lisp -- 5921 4021 4031 [gesture...]
+;;;;   $LISP --non-interactive --load inspect/nested-copyrect.lisp -- 5921 4021 4031 [gesture...]
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

@@ -3,7 +3,7 @@
 ;;;; max-chain caps how hard it searches.  Measure encode time + size for a heavy
 ;;;; churning region at several max-chain levels — is low-effort ZRLE ~TRLE-fast at
 ;;;; acceptable size?  In-process, host-load-immune.
-;;;;   sbcl --non-interactive --load backend/inspect/zrle-effort.lisp
+;;;;   $LISP --non-interactive --load src/inspect/zrle-effort.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -3,7 +3,7 @@
 ;;;; possible frame: a Raw red|blue split.  Point a picky client (macOS Screen
 ;;;; Sharing) at <host>:5903 to see (a) exactly what pixel format / encodings it
 ;;;; demands and (b) whether it can display a plain Raw frame in our format at all.
-;;;;   sbcl --non-interactive --load backend/inspect/rfb-sniff.lisp   (logs to stdout)
+;;;;   $LISP --non-interactive --load src/inspect/rfb-sniff.lisp   (logs to stdout)
 (require :asdf)
 (require :sb-bsd-sockets)
 (defpackage #:sniff (:use #:cl)) (in-package #:sniff)

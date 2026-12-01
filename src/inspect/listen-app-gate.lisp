@@ -16,8 +16,8 @@
 ;;;;     the gadget would let the ear's own copy reappear on the next tick.
 ;;;;   * Stop stops the ear and takes the sink off the mix with it.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 8192 --non-interactive \
-;;;;        --load backend/inspect/listen-app-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 8192 --non-interactive \
+;;;;        --load src/inspect/listen-app-gate.lisp
 ;;;;
 ;;;; The models come from GLASS_EARS, or stave's export directory if that is unset; with no
 ;;;; recognizer on the box the hearing checks cannot be run, and the gate says so rather than

@@ -1,8 +1,8 @@
 ;;;; vnc-credential-gate.lisp — a credential belongs to ONE WIRE, and a seat can open
 ;;;; and close a VNC port from its own root menu.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/vnc-credential-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/vnc-credential-gate.lisp
 ;;;;
 ;;;; THE CLAIM THAT MATTERS IS THE ONE THAT WAS IMPOSSIBLE BEFORE.  GLASS:*VNC-PASSWORD*
 ;;;; was a global read inside the handshake, so it applied to every listener at once, and
@@ -431,7 +431,7 @@
 
 (defparameter *child*
   (string-trim '(#\Space #\Newline)
-               (sh (format nil "sbcl --non-interactive --disable-debugger --load ~a 2>/dev/null | grep '^CHILD ' || true"
+               (sh (format nil "${LISP:-sbcl} --non-interactive --disable-debugger --load ~a 2>/dev/null | grep '^CHILD ' || true"
                            *child-src*))))
 (format t "    ~a~%" *child*)
 (check (search "seal=NIL" *child*)

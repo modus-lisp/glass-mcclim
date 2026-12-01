@@ -2,7 +2,7 @@
 ;;;; window (interactive; composite per pointer event) and a flooding terminal
 ;;;; (heavy content churn).  Parses FramebufferUpdates by SKIPPING each ZRLE rect
 ;;;; by its length prefix — no decode, so it can't desync or hang on a live frame.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/fps-bench.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/fps-bench.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

@@ -15,7 +15,7 @@
 ;;;; not make it its own predecessor, and a window that has since closed is not somewhere to
 ;;;; send keys.
 ;;;;
-;;;;   sbcl --script inspect/focus-history-gate.lisp
+;;;;   $LISP --script inspect/focus-history-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

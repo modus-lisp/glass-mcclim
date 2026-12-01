@@ -11,7 +11,7 @@
 ;;;;
 ;;;; The load-bearing check is "raise the McCLIM window -> the overlap turns its
 ;;;; colour": that is the one that fails before the fix.  In-process, no VNC.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/zorder-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/zorder-gate.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -3,7 +3,7 @@
 ;;;; slowness).  Run a frame in WM mode, draw a small rectangle from its display
 ;;;; loop, and assert the resulting fb-damage box is small — the mirror's dirty
 ;;;; region, not :full.  In-process, host-load-immune.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/mcclim-damage-proof.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/mcclim-damage-proof.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

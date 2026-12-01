@@ -2,7 +2,7 @@
 ;;;; sockets/threads/WM).  Simulate a window MOVE and confirm that the server's
 ;;;; snapshot-move + dirty-rects, applied on the client as CopyRect + exposed
 ;;;; rects, reconstruct the new framebuffer EXACTLY.  0 differing pixels == correct.
-;;;;   sbcl --non-interactive --load backend/inspect/copyrect-unit.lisp
+;;;;   $LISP --non-interactive --load src/inspect/copyrect-unit.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -2,7 +2,7 @@
 ;;;; clim-debugger) as a window on the glass OPEN LOOK desktop.  Evaluates a form
 ;;;; that errors a few frames deep; the debugger pops up with the condition,
 ;;;; restarts and an inspectable backtrace.  Clicks a frame to reveal its locals.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-debug-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-debug-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

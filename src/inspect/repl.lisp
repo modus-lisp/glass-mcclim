@@ -1,5 +1,5 @@
 ;;;; repl.lisp — type a form into the McCLIM Listener over glass and screenshot it.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/repl.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/repl.lisp
 ;;;; Proves keyboard input drives a real interactive REPL/editor over VNC.
 
 (require :asdf)

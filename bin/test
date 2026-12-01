@@ -1,0 +1,25 @@
+":" ; exec "${LISP:-sbcl}" --script "$0" "$@"
+;;;; bin/test — glass-mcclim's tests, offline: the command's usage in the image, then the
+;;;; gates under src/inspect/ that drive the McCLIM desktop in-process (no VNC client, no
+;;;; network), each in a fresh image.  Needs McCLIM from Quicklisp.
+;;;; Exits 0 only if every check passed.  `bin/test --help'.
+
+(require :asdf)
+(when (intersection (uiop:command-line-arguments) '("-h" "--help") :test #'string=)
+  (format t "usage: bin/test~%~%Run glass-mcclim's offline test suite: the command's usage and the~%~
+             in-process desktop gates.  No network.  Needs McCLIM from Quicklisp.~%~%~
+             environment:~%  LISP   the Lisp to run on (default: sbcl)~%")
+  (uiop:quit 0))
+
+(let* ((repo (uiop:pathname-parent-directory-pathname (uiop:pathname-directory-pathname *load-truename*)))
+       (ql (merge-pathnames "quicklisp/setup.lisp" (user-homedir-pathname))))
+  (unless (or (find-package "QL") (not (probe-file ql))) (load ql))
+  (asdf:initialize-source-registry
+   `(:source-registry (:tree ,(uiop:pathname-parent-directory-pathname repo))
+                      (:exclude "vendor" "deps" ".claude" ".git") :inherit-configuration)))
+
+;; The system is mcclim-glass, the name it had inside glass.
+(uiop:quit (handler-case (progn (handler-bind ((warning #'muffle-warning))
+                                  (asdf:test-system "mcclim-glass"))
+                                (format t "~&glass-mcclim: every test passed~%") 0)
+             (error (e) (format t "~&glass-mcclim: FAILED: ~a~%" e) 1)))

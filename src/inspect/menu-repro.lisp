@@ -7,7 +7,7 @@
 ;;;;
 ;;;; Runs clim-demo::gadget-test — menu bar: Lisp / Edit / View / Search; the Lisp
 ;;;; menu has a nested "Heir" submenu.  Dumps /tmp/menu-*.png for each state.
-;;;;   sbcl --dynamic-space-size 4096 --disable-debugger --load backend/inspect/menu-repro.lisp
+;;;;   $LISP --dynamic-space-size 4096 --disable-debugger --load src/inspect/menu-repro.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

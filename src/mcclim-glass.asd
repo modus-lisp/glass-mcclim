@@ -18,7 +18,21 @@
                (:file "wm")
                (:file "control")
                (:file "introspect")     ; source-of / where-is, over the control wire
-               (:file "compositor")))
+               (:file "compositor")
+               (:file "cli"))           ; the glass-mcclim command (bin/glass-mcclim): MAIN returns an exit code
+  :in-order-to ((test-op (test-op "mcclim-glass/test"))))
+
+(asdf:defsystem "mcclim-glass/test"
+  :description "bin/test: the command's arguments in the image, then the offline gates under
+inspect/, each in a fresh image on $LISP."
+  :depends-on ("mcclim-glass")
+  :components ((:module "inspect"
+                :serial t
+                :components ((:file "cli-test")    ; bin/glass-mcclim's arguments, in the image
+                             (:file "gates"))))    ; the offline gate scripts, one process each
+  ;; Each RUN signals an error on a failure: test-op ignores what PERFORM returns.
+  :perform (test-op (o c) (uiop:symbol-call :mcclim-glass.cli-test :run)
+                          (uiop:symbol-call :mcclim-glass.gates :run)))
 
 (asdf:defsystem "mcclim-glass/speak"
   :description "A window to type into: the desktop's voice (glass/speech) behind a text box and

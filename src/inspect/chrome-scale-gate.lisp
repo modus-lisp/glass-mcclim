@@ -15,7 +15,7 @@
 ;;;; 3/2 is in the list on purpose.  Integer scales can agree by accident when both sides
 ;;;; round the same way; a fractional one is where a second rounding site would show.
 ;;;;
-;;;;   sbcl --script inspect/chrome-scale-gate.lisp
+;;;;   $LISP --script inspect/chrome-scale-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

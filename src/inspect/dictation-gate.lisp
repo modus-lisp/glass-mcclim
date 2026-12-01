@@ -1,7 +1,7 @@
 ;;;; dictation-gate.lisp — the ear typing into an app that has never heard of it.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 8192 --non-interactive \
-;;;;        --load backend/inspect/dictation-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 8192 --non-interactive \
+;;;;        --load src/inspect/dictation-gate.lisp
 ;;;;
 ;;;; src/dictation.lisp claims that speech reaches the focused window as ORDINARY KEYSTROKES,
 ;;;; through the injector the RFB server installs, so that no app needs to know the ear exists.

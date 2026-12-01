@@ -1,6 +1,6 @@
 ;;;; stock-app.lisp — run an unmodified stock McCLIM example over glass + screenshot it.
 ;;;;
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/stock-app.lisp -- <frame> <w> <h>
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/stock-app.lisp -- <frame> <w> <h>
 ;;;;
 ;;;; e.g. clim-demo::gadget-test / clim-demo::clim-fig / clim-demo::address-book.
 ;;;; Runs the frame on a glass port and saves what a VNC client sees to a PNG.

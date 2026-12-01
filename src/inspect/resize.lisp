@@ -1,6 +1,6 @@
 ;;;; resize.lisp — exercise desktop resize both ways over the glass McCLIM backend.
 ;;;;
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/resize.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/resize.lisp
 ;;;;
 ;;;; A frame whose canvas size is a slot; pressing +/- relays it out.  Headless
 ;;;; harness: (1) server->client — press '+', confirm the client is told the new

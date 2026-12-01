@@ -3,7 +3,7 @@
 ;;;; directly, in-process (no socket): compositing (wm-composite: blit wallpaper +
 ;;;; all windows) for a drag-sized damage box vs the whole screen, and the sender's
 ;;;; diff+encode over the damage.  Whatever dominates here is the jank.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/composite-profile.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/composite-profile.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -1,6 +1,6 @@
 ;;;; wm-term-demo.lisp — a terminal AND a CLIM app as windows on the OPEN LOOK
 ;;;; desktop; type into the (focused) terminal window over VNC.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-term-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-term-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

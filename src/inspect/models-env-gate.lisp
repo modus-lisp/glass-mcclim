@@ -19,7 +19,7 @@
 ;;;; DEFVAR here that reads POSIX-GETENV at load is the same bug waiting; the fix is to read
 ;;;; at USE, which is what HEARING-MODELS and SPEECH-VOICE do.
 ;;;;
-;;;;   sbcl --script inspect/models-env-gate.lisp
+;;;;   $LISP --script inspect/models-env-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

@@ -4,7 +4,7 @@
 ;;;; mirror's actual screen position, click its menu bar THERE, and screenshot.
 ;;;; If McCLIM positions the dropdown from its own (WM-overridden) idea of where
 ;;;; the window is, the menu lands detached from the window.
-;;;;   sbcl --dynamic-space-size 4096 --disable-debugger --load backend/inspect/wm-menu-repro.lisp
+;;;;   $LISP --dynamic-space-size 4096 --disable-debugger --load src/inspect/wm-menu-repro.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

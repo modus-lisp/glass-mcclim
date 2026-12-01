@@ -17,7 +17,7 @@
 ;;;; The last check types for real rather than asserting on a variable: a variable being set is
 ;;;; what the fix DID, and keys arriving is what it was FOR.
 ;;;;
-;;;;   sbcl --script inspect/dictation-keyboard-gate.lisp
+;;;;   $LISP --script inspect/dictation-keyboard-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

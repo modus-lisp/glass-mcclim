@@ -1,7 +1,7 @@
 ;;;; damage-visual.lisp — correctness check for damage-clipped compositing: two
 ;;;; terminals over a wallpaper; type in each, drag one ACROSS the other and away.
 ;;;; If the clip is right, both terminals + wallpaper stay intact (no stale pixels).
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/damage-visual.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/damage-visual.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

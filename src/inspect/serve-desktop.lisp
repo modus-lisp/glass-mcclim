@@ -1,7 +1,7 @@
 ;;;; serve-desktop.lisp — a PERSISTENT OPEN LOOK glass desktop over VNC (blocks).
 ;;;; SVG wallpaper + the full Apps menu (Calculator, Browser, Inspector, Debugger,
 ;;;; Image Viewer, Listener, ...).  Point any VNC client at <host>:5901.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --load backend/inspect/serve-desktop.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --load src/inspect/serve-desktop.lisp
 ;;;;
 ;;;; GLASS_DISPLAY picks the display number (default 1), X-style: every port this desktop owns
 ;;;; is derived from it, so a second desktop is one environment variable and not a fork of this

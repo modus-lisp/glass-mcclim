@@ -23,10 +23,10 @@
 ;;;;   9. the holder indicator, off and on
 ;;;;
 ;;;; In-process; one real CLIM frame in a thread, everything else deterministic.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/clim-handoff-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/clim-handoff-gate.lisp
 ;;;; With a directory argument it also writes a PNG of each seat's screen per scene:
-;;;;   ... --load backend/inspect/clim-handoff-gate.lisp -- /tmp/handoff
+;;;;   ... --load src/inspect/clim-handoff-gate.lisp -- /tmp/handoff
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

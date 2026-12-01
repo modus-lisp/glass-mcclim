@@ -8,7 +8,7 @@
 ;;;; :resize to the app and its relaid-out window came back bigger (the full
 ;;;; compositor -> app -> compositor loop); (4) a content click through the WM
 ;;;; input path focuses the actor window.  In-process, no VNC — host-load-immune.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --load backend/inspect/compositor-proof.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --load src/inspect/compositor-proof.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

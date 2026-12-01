@@ -28,10 +28,10 @@
 ;;;; to mint identities, and the home directory's key stores are checked at the end.  What it
 ;;;; serves, it serves on 127.0.0.1.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/two-seat-desktop-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/two-seat-desktop-gate.lisp
 ;;;; With a directory argument it also writes a PNG of each seat's screen per scene:
-;;;;   ... --load backend/inspect/two-seat-desktop-gate.lisp -- /tmp/two-seat
+;;;;   ... --load src/inspect/two-seat-desktop-gate.lisp -- /tmp/two-seat
 
 (require :asdf)
 (require :sb-posix)

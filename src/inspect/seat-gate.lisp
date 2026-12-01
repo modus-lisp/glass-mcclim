@@ -12,10 +12,10 @@
 ;;;; what is on the screen is precisely the bug this design could have.
 ;;;;
 ;;;; In-process, no VNC, no sockets, fully deterministic.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/seat-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/seat-gate.lisp
 ;;;; With a directory argument it also writes a PNG of each seat's screen per scene:
-;;;;   ... --load backend/inspect/seat-gate.lisp -- /tmp/seats
+;;;;   ... --load src/inspect/seat-gate.lisp -- /tmp/seats
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

@@ -1,6 +1,6 @@
 ;;;; wm-tabs-demo.lisp — a tabbed terminal on the WM desktop: type in shell 1,
 ;;;; open a new tab (+), type in shell 2, switch back.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-tabs-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-tabs-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

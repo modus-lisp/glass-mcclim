@@ -5,7 +5,7 @@
 ;;;; CopyRect only fires when the sender is exactly one frame behind the compositor
 ;;;; (caught-up); if it falls behind it correctly falls back to encoding the
 ;;;; exposed region — so this measures how often the fast path actually wins.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/copyrect-count.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/copyrect-count.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

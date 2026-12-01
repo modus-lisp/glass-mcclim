@@ -1,6 +1,6 @@
 ;;;; menu-submenu.lisp — verify a nested submenu (the "Heir >" fly-out) opens on
 ;;;; HOVER over its parent item.  IN-PROCESS (reads fb, injects pointer events).
-;;;;   sbcl --dynamic-space-size 4096 --disable-debugger --load backend/inspect/menu-submenu.lisp
+;;;;   $LISP --dynamic-space-size 4096 --disable-debugger --load src/inspect/menu-submenu.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

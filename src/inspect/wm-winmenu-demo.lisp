@@ -1,7 +1,7 @@
 ;;;; wm-winmenu-demo.lisp — the OPEN LOOK Window Menu.  Click the title-bar wedge
 ;;;; to open it (Full Size / Back / Refresh / Quit); Full Size maximises, Quit
 ;;;; closes.  In-process, introspecting the live menu for exact click points.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-winmenu-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-winmenu-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

@@ -2,7 +2,7 @@
 ;;;; sockets/threads), so host load doesn't skew it.  Simulate a terminal-sized
 ;;;; region changing every frame and time the RFB sender's stages: diff (find
 ;;;; dirty tiles) / ZRLE-encode / snapshot-update.
-;;;;   sbcl --non-interactive --load backend/inspect/encode-profile.lisp
+;;;;   $LISP --non-interactive --load src/inspect/encode-profile.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -21,8 +21,8 @@
 ;;;; and the root menu's "Speak clipboard" is checked to be the opposite: present with no
 ;;;; selection anywhere, and reading the clipboard rather than any window.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
-;;;;        --load backend/inspect/selection-menu-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
+;;;;        --load src/inspect/selection-menu-gate.lisp
 ;;;;
 ;;;; It serves on 5958 to stay clear of the live desktops.
 

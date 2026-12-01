@@ -1,6 +1,6 @@
 ;;;; mcclim-demo.lisp — proof the McCLIM software renderer feeds a glass framebuffer.
 ;;;;
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load inspect/mcclim-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load inspect/mcclim-demo.lisp
 ;;;;
 ;;;; McCLIM's raster backend (mcclim-render) draws arbitrary CLIM graphics — lines,
 ;;;; fills, TrueType text — into a (unsigned-byte 32) 0xAARRGGBB array.  We blit

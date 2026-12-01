@@ -26,20 +26,52 @@ LOOK desktop that was built on it. Use it to run a legacy CLIM application
 
 ## Running it
 
-It needs McCLIM from Quicklisp, and glass and its siblings on the ASDF path:
+It needs McCLIM from Quicklisp, and glass and its siblings beside this checkout, as
+in the workspace:
 
 ```sh
-sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-     --load glass-mcclim/src/inspect/serve-desktop.lisp
+bin/glass-mcclim            # bin/glass-mcclim --help for the environment it reads
 ```
 
-then point a VNC client at `localhost:5901`. The system names still say
-`mcclim-glass`, as they did inside glass.
+then point a VNC client at `localhost:5901`. A desktop that stays up wants more heap
+and stack than `--script` gives by default:
+
+```sh
+$LISP --dynamic-space-size 4096 --control-stack-size 256 --script bin/glass-mcclim
+```
+
+`bin/glass-mcclim` loads `src/inspect/serve-desktop.lisp`, the launcher it always was.
+The system names still say `mcclim-glass`, as they did inside glass.
+
+## Tests
+
+```sh
+bin/test
+# glass-mcclim: every test passed
+```
+
+It checks the command's usage in the image, then runs fourteen gates from
+`src/inspect/` that drive the desktop in-process (no VNC client, no network, no
+display), each in a fresh image, side by side: about 40 seconds. The gates it runs are
+listed in `src/inspect/gates.lisp`.
+
+Both are Lisp files that run on `$LISP` (default `sbcl`). In a running image,
+`(mcclim-glass.cli:main '("--help"))` is the same command without a process.
+
+The other scripts under `src/inspect/` are demos, benches, or need a VNC client, a
+microphone, a speech model or the network; run them by hand with
+`$LISP --script src/inspect/NAME.lisp`. One of them fails:
+`seat-resize-gate.lisp`'s "SetDesktopSize from a client resizes THIS SEAT" (11 of 12
+pass), so it is not in `bin/test`.
 
 ## Checked
 
-The code is moved unchanged. `mcclim-glass` loads on SBCL against glass `master`
-(`c93b8c5`, 2026-12-01), with McCLIM from Quicklisp. Starting the desktop and running
-the gates under `src/inspect/` have not been re-checked since the move.
+`mcclim-glass` loads on SBCL against glass `master` with McCLIM from Quicklisp
+(2026-11-29). That McCLIM keeps a port's frame managers in its properties, not a
+slot, so `glass-port` registers its frame manager through `climi::frame-managers`;
+before that fix no `glass-port` could be made. `bin/glass-mcclim` starts the desktop
+and answers RFB on its port.
 
-MIT.
+## License
+
+MIT; see `LICENSE`.

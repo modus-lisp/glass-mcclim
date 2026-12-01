@@ -15,11 +15,11 @@
 ;;;; the picture is the session's taste, the pixels are one seat's, and the pixels are
 ;;;; cut FROM the picture whenever the screen size changes.
 ;;;;
-;;;;   sbcl --script inspect/seat-resize-gate.lisp
+;;;;   $LISP --script inspect/seat-resize-gate.lisp
 
 (require :asdf)
 
-;;; WHERE QUICKLISP IS.  McCLIM comes from there and `sbcl --script' implies
+;;; WHERE QUICKLISP IS.  McCLIM comes from there and `$LISP --script' implies
 ;;; --no-userinit, so nothing has loaded it yet.  The other gates say
 ;;; (load "~/quicklisp/setup.lisp"), which is one machine's answer and is item 1 on
 ;;; docs/RUNNING.md's list of things a fresh checkout still needs hands for; this asks

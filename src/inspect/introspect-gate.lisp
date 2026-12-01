@@ -1,6 +1,6 @@
 ;;;; introspect-gate.lisp — a running image can show its own source.
 ;;;;
-;;;;   sbcl --script backend/inspect/introspect-gate.lisp
+;;;;   $LISP --script src/inspect/introspect-gate.lisp
 ;;;;
 ;;;; The claim is narrow and worth pinning: SOURCE-OF returns the TEXT in the file,
 ;;;; comments and all, for the several different things a name can name — and says so

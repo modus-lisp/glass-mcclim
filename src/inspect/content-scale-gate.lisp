@@ -20,7 +20,7 @@
 ;;;; nothing is invented, which is what text drawn as pixels wants.  Interpolation would blur
 ;;;; glyph edges that were already sharp.
 ;;;;
-;;;;   sbcl --script inspect/content-scale-gate.lisp
+;;;;   $LISP --script inspect/content-scale-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

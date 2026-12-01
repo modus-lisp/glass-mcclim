@@ -22,7 +22,7 @@
 ;;;; from them — a test that called the handler with a tidy sequence would have passed
 ;;;; against the broken code.
 ;;;;
-;;;;   sbcl --script inspect/menu-gesture-gate.lisp
+;;;;   $LISP --script inspect/menu-gesture-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

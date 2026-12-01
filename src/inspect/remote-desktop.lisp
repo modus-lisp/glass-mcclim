@@ -6,8 +6,8 @@
 ;;;; wallpaper, root menu, terminal — plus mcclim-glass/remote, so "Remote desktop"
 ;;;; is in the menu and OPEN-REMOTE opens one without a pointer.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --load backend/inspect/remote-desktop.lisp -- 5921 5931 4021
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --load src/inspect/remote-desktop.lisp -- 5921 5931 4021
 ;;;;        (outer VNC port, inner desktop's VNC port, control socket)
 
 (require :asdf)

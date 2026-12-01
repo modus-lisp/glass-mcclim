@@ -21,7 +21,7 @@
 ;;;;   rectangle of real pixels and does not acquire a second kind; the scale says only
 ;;;;   what a LAYOUT number is multiplied by before it becomes one.
 ;;;;
-;;;;   sbcl --script inspect/density-gate.lisp
+;;;;   $LISP --script inspect/density-gate.lisp
 
 (require :asdf)
 (unless (find-package :quicklisp)

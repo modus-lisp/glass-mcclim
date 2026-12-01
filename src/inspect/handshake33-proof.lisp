@@ -2,7 +2,7 @@
 ;;;; macOS Screen Sharing speaks), not just 3.8.  A raw 3.3 client connects, and we
 ;;;; assert the server dictates a single u32 security type (no type-list, no
 ;;;; SecurityResult), then reaches ServerInit and delivers a frame.
-;;;;   sbcl --non-interactive --load backend/inspect/handshake33-proof.lisp
+;;;;   $LISP --non-interactive --load src/inspect/handshake33-proof.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

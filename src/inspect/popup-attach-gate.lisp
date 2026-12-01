@@ -25,10 +25,10 @@
 ;;;;      still work, and the driver's offset stayed zero throughout
 ;;;;
 ;;;; In-process; one real CLIM frame in a thread, everything else deterministic.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --non-interactive --load backend/inspect/popup-attach-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --non-interactive --load src/inspect/popup-attach-gate.lisp
 ;;;; With a directory argument it also writes a PNG of each seat's screen per scene:
-;;;;   ... --load backend/inspect/popup-attach-gate.lisp -- /tmp/popup
+;;;;   ... --load src/inspect/popup-attach-gate.lisp -- /tmp/popup
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

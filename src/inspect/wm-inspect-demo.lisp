@@ -1,7 +1,7 @@
 ;;;; wm-inspect-demo.lisp — the Genera-lineage object inspector (McCLIM's
 ;;;; Clouseau) as a window on the glass OPEN LOOK desktop.  Opens the inspector
 ;;;; on a nested Lisp object and drills into a slot by clicking a value.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-inspect-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-inspect-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

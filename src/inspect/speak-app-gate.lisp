@@ -16,8 +16,8 @@
 ;;;;     not "the function returned"), and counted as said with nothing failed.
 ;;;;   * Hush stops a paragraph that is still being spoken.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
-;;;;        --load backend/inspect/speak-app-gate.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive \
+;;;;        --load src/inspect/speak-app-gate.lisp
 ;;;;
 ;;;; The voice comes from GLASS_VOICE, or the lessac medium export if that is unset; with no
 ;;;; voice on the box at all the speaking checks cannot be run, and the gate says that rather

@@ -1,6 +1,6 @@
 ;;;; wm-calc-demo.lisp — launch McCLIM's Calculator from the Apps submenu, then
 ;;;; press a few keys and read the result, all over VNC.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-calc-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-calc-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

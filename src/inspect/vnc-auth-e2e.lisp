@@ -2,7 +2,7 @@
 ;;;; protected glass server: the correct password reaches ServerInit; a wrong one
 ;;;; gets SecurityResult=failed and is dropped.  Exercises the real server handshake
 ;;;; (3.8 type list -> VNC auth -> DES verify), not just the DES primitive.
-;;;;   sbcl --non-interactive --load backend/inspect/vnc-auth-e2e.lisp
+;;;;   $LISP --non-interactive --load src/inspect/vnc-auth-e2e.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -23,8 +23,8 @@
 ;;;;   G     five idle seconds                            (composites should be 0/s)
 ;;;;
 ;;;; Needs loom (the browser and its page generator), which glass does not depend on.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 6144 --non-interactive \
-;;;;        --load backend/inspect/desktop-scroll-bench.lisp [VNCPORT] [decode] [off]
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 6144 --non-interactive \
+;;;;        --load src/inspect/desktop-scroll-bench.lisp [VNCPORT] [decode] [off]
 ;;;; VNCPORT defaults to 5921; "decode" adds the pixel check (Raw, so slower and
 ;;;; fatter on the wire); "off" is the control arm with *wm-scroll-copyrect* NIL.
 (require :asdf)

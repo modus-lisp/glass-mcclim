@@ -1,7 +1,7 @@
 ;;;; wm-wallpaper-demo.lisp — an SVG desktop background.  weft rasterises a
 ;;;; bundled wallpaper.svg into a screen-sized framebuffer; the WM composites
 ;;;; windows on top.  No SDL, no X.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-wallpaper-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-wallpaper-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

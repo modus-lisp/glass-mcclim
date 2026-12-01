@@ -3,7 +3,7 @@
 ;;;; bytes (pack-rect) but sends them RAW: no zlib, no length prefix, tiles self-
 ;;;; delimiting.  So the decode is the oracle's ZRLE tile parser run straight on
 ;;;; the packed bytes — if pixels match, the wire framing is correct.
-;;;;   sbcl --non-interactive --load backend/inspect/trle-unit.lisp
+;;;;   $LISP --non-interactive --load src/inspect/trle-unit.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

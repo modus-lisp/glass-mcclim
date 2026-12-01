@@ -2,7 +2,7 @@
 ;;;; response, DES from seal).  The DES known-answer vectors live in seal's own
 ;;;; self-test; here we check the RFB-specific wiring: a response verifies against
 ;;;; its own password and not another, and is 16 bytes.
-;;;;   sbcl --non-interactive --load backend/inspect/vncauth-test.lisp
+;;;;   $LISP --non-interactive --load src/inspect/vncauth-test.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -4,7 +4,7 @@
 ;;;; full-screen churn (worst case) and a small dirty region (typical desktop),
 ;;;; on the TRLE path.  Reports the CPU-only fps ceiling + bytes/frame, then the
 ;;;; other two caps that bound the REAL number (60Hz pull cadence, link bandwidth).
-;;;;   sbcl --non-interactive --load backend/inspect/fps-measure.lisp
+;;;;   $LISP --non-interactive --load src/inspect/fps-measure.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

@@ -2,7 +2,7 @@
 ;;;; desktop, launched FROM THE ROOT MENU.  Right-click the workspace, pick
 ;;;; "Browse", and loom renders weft into a decorated window; then click a link
 ;;;; inside that window to navigate in place.  No SDL, no X.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-browse-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-browse-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

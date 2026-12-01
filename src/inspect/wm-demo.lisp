@@ -1,6 +1,6 @@
 ;;;; wm-demo.lisp — the OPEN LOOK window manager: two decorated windows on the
 ;;;; teal workspace, then drag one by its title bar.  Screenshots along the way.
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-demo.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

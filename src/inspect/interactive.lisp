@@ -1,6 +1,6 @@
 ;;;; interactive.lisp — a live McCLIM frame served over VNC by the glass backend.
 ;;;;
-;;;;   sbcl --dynamic-space-size 4096 --non-interactive --load backend/inspect/interactive.lisp
+;;;;   $LISP --dynamic-space-size 4096 --non-interactive --load src/inspect/interactive.lisp
 ;;;;
 ;;;; Defines a tiny CLIM frame (a click/keystroke counter), runs it on a glass
 ;;;; port, then drives it headlessly: an in-process VNC client reads the rendered

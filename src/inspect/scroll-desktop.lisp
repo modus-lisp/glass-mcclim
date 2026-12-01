@@ -7,8 +7,8 @@
 ;;;; run — because the number being measured is a ratio between two encodings of the
 ;;;; same pixels, and a page that changed between the arms would decide it.
 ;;;;
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 \
-;;;;        --load backend/inspect/scroll-desktop.lisp -- 5931 4031
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 \
+;;;;        --load src/inspect/scroll-desktop.lisp -- 5931 4031
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")

@@ -2,7 +2,7 @@
 ;;;; switches to WIREFRAME (window stays put, only an outline moves) once the send
 ;;;; backlog crosses the threshold; on release the window lands at the final spot.
 ;;;; Drives wm-on-pointer directly with a forced glass:*send-queue*.  In-process.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/adaptive-drag-proof.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/adaptive-drag-proof.lisp
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
 (handler-bind ((warning #'muffle-warning))

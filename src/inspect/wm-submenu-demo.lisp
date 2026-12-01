@@ -2,7 +2,7 @@
 ;;;; Terminal + an Apps submenu.  Right-click the workspace, hover "Apps" to open
 ;;;; the submenu, then launch an app from it.  Runs in-process, so it introspects
 ;;;; the live menu tree for exact click points.
-;;;;   sbcl --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load backend/inspect/wm-submenu-demo.lisp
+;;;;   $LISP --control-stack-size 256 --dynamic-space-size 4096 --non-interactive --load src/inspect/wm-submenu-demo.lisp
 
 (require :asdf)
 (load "~/quicklisp/setup.lisp")
