@@ -182,7 +182,7 @@
   (let ((n (or (getf initargs :port) (and server-path (getf (rest server-path) :port)))))
     (when n (setf (glass-port-num port) n)))
   (push (make-instance 'glass-frame-manager :port port)
-        (slot-value port 'climi::frame-managers)))
+        (climi::frame-managers port)))
 
 (defun next-timestamp (port) (incf (glass-port-clock port)))
 
